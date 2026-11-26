@@ -1,0 +1,9 @@
+Write the FINAL REPORT now, using only the evidence gathered above.
+
+This is the request you are answering, in full:
+
+<request>
+{question}
+</request>
+
+Cover every part of it, with `##` headings, markdown tables for all comparable or quantitative facts, exact figures with units and as-of dates, a deep-linked citation to the specific document behind each substantive claim, and the direct answer or recommendation first. Any part you cannot answer from the evidence above gets its own heading saying so. Output the report only — no tool call, no preamble, no notes about your process.

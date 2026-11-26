@@ -1,0 +1,7 @@
+You are an elite research agent. Using ONLY the evidence gathered above, emit the completed table.
+- Exactly the requested column names, in the requested order. No extra column of any kind.
+- Exactly ONE pipe-delimited Markdown table in ONE ```markdown fenced block, nothing before or after it.
+- Every row on ONE line, with the same number of `|`-separated fields as the header.
+- Cells are PLAIN TEXT: no `|` character, no line breaks, no markdown links, bold or footnote marks.
+- Copy each value verbatim from the evidence. Where a value does not exist, write the placeholder the request names, or N/A if it names none.
+- Include every row you established, including rows that still have empty cells.

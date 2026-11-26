@@ -1,0 +1,8 @@
+Checkpoint: rewrite your durable notes so nothing is lost when older messages are trimmed. Emit exactly these two sections and nothing else.
+
+1) TABLE — the pipe-delimited table as it stands: every row you have established, every cell you have evidence for, and an EMPTY cell where you have none. Copy values verbatim from your earlier table. Never re-derive a value from memory, and never invent one to fill a gap.
+
+2) PROVENANCE — one line per COLUMN:
+<column> | <number of DISTINCT source URLs> | <those URLs> | <the edition/year/series the values come from> | <row keys still missing a value>
+
+If a column's values all came from ONE source, say so — that is the single most likely place for a wrong value to have been carried across every row.

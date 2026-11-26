@@ -1,0 +1,41 @@
+[build-system]
+# 77: the first to take `project.license-files`.
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brave-search-evals"
+version = "1.0.0"
+description = "Harness and prompts for eleven public search benchmarks"
+requires-python = ">=3.11"
+# A built package ships the Apache-2.0 prompts, so it ships that licence's text, which NOTICE cites.
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+dependencies = [
+    "httpx>=0.27",
+    "openai>=3.0",           # Responses API
+    "anthropic>=2.3",        # Messages API: adaptive thinking, `output_config`
+    "pyarrow>=16",           # parquet datasets
+    "pandas>=2.2,<3",        # WideSearch scoring, as upstream: pandas 3 keeps NaN through `astype(str)`
+    "dateparser>=1.2",       # WideSearch `norm_date` and `date_near`
+]
+
+# Present, if empty, so uv stops here and never applies a parent directory's settings to the lock.
+[tool.uv]
+
+[tool.setuptools.packages.find]
+include = ["harness*", "benchmarks*"]
+
+# The prompts ARE the release; without this they are absent from a non-editable install.
+[tool.setuptools.package-data]
+"*" = ["*.txt"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# Verbatim prompt text: re-wrapping it changes the bytes that reach the model.
+"harness/agent.py" = ["E501"]
+

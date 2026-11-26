@@ -1,0 +1,11 @@
+Coverage checkpoint. Do not write the final table yet.
+
+Report exactly these four lines:
+ROWS: <rows established / rows the request implies>
+MISSING CELLS: <count, and the entity+column pairs>
+SINGLE-SOURCED COLUMNS: <columns whose every value came from ONE page>
+VINTAGE: <the edition/year each column's values come from>
+
+Then, if anything is missing, unverified or single-sourced and you still have search budget, issue targeted searches for those cells NOW, in this turn — one search per entity+column, and for a single-sourced column search a DIFFERENT source for a few of its rows.
+
+This checkpoint is NOT the answer. You will be asked for the table on a later turn — do not write it here, and do not treat these four lines as your deliverable.

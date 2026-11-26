@@ -1,0 +1,11 @@
+Read the research request below and compile it into a specification. Do not answer it and do not search.
+
+Return ONLY a JSON object with these keys:
+  "answer_shape": one of "single" (exactly one thing is wanted), "set" (every thing meeting a condition), "count" (only a number), "count_and_set" (a number AND the things).
+  "entity_type": the kind of thing the answer consists of, as a short noun phrase ("US state", "Nasdaq-listed company", "UNESCO World Heritage site").
+  "conditions": a list of objects {"id": "C1", "text": "<one condition, stated so it can be checked against one entity>"}. Split every distinct requirement — each date bound, threshold, category, geography and exclusion — into its own condition. A condition must be answerable YES or NO about a single candidate.
+  "as_of": the date or period the question anchors to, verbatim from the question, or null.
+  "expected_register": a list of 2-4 SHORT descriptions of documents that would list ALL qualifying entities at once — the ranking, the official table, the regulatory index, the canonical "list of ..." page, the census release. Name the kind of document and its likely publisher.
+
+=== REQUEST ===
+{question}

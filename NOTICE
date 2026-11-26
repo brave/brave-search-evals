@@ -1,0 +1,105 @@
+Third-party material in this repository
+=======================================
+
+The code in this repository is MIT-licensed (see LICENSE). Some prompt text and grading logic is
+not ours: it is reproduced or ported from the benchmark, or the harness, that defines it. A grader
+has to be the benchmark's own grader, and rewording its prompt would change what it measures. That
+material stays under its own licence and copyright, listed below.
+
+Where to find it:
+  - prompt text: benchmarks/*/ (verbatim unless noted)
+  - grading logic: some benchmarks/<name>/bench.py files, ported so that verdicts are parsed and
+    scored the way the benchmark's own harness does
+  - the search tool's description: harness/agent.py
+
+
+1. Material under a stated licence
+----------------------------------
+
+MIT, Copyright (c) 2024 OpenAI
+  Source: openai/simple-evals
+  - benchmarks/simpleqa/grader_prompt.txt
+  - benchmarks/browsecomp/grader_prompt.txt, user_prompt.txt
+  - benchmarks/seal/grader_prompt.txt and benchmarks/simpleqa_verified/grader_prompt.txt:
+    simple-evals' SimpleQA grader, as adapted by the SealQA and SimpleQA Verified authors
+    (their changes are covered in section 2)
+
+MIT, Copyright (c) 2025 centerforaisafety
+  Source: centerforaisafety/hle
+  - benchmarks/hle/grader_prompt.txt
+  - the answer format that ends benchmarks/hle/system_prompt.txt and finalize_prompt.txt
+  - benchmarks/hle/bench.py: the judge's answer schema
+
+MIT, Copyright (c) 2025 texttron
+  Source: texttron/BrowseComp-Plus
+  - benchmarks/browsecomp_plus/grader_prompt.txt, user_prompt.txt
+  - benchmarks/browsecomp_plus/bench.py: the canary sentence and the verdict patterns, ported
+
+MIT, Copyright (c) 2025 ByteDance
+  Source: ByteDance-Seed/WideSearch
+  - benchmarks/widesearch/judge_column_prompt.txt, align_prompt.txt
+  - benchmarks/widesearch/bench.py: the cell preprocessors, metrics and parsers, ported
+
+MIT, Copyright (c) 2025 The LLM Data Company
+  Source: The-LLM-Data-Company/rubric, the per-criterion grader the DRACO paper grades with
+  - benchmarks/draco/grader_prompt.txt
+  - benchmarks/draco/bench.py: the verdict schema, the grader's user turn and the score
+    aggregation, ported
+
+MIT, Copyright (c) 2025 Vals AI, Inc.
+  Source: vals-ai/finance-agent-v2, the agent prompt in finance_agent/prompt.py
+  - benchmarks/financeagent/system_prompt.txt, adapted
+
+MIT, Copyright (c) 2025 Exa Labs
+  Source: exa-labs/benchmarks, the search tool in harness/tools.py
+  - harness/agent.py: the search_web tool's description and its query parameter's description.
+    The second sentence of each was added by this repository.
+
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), the FRAMES authors
+  Source: Krishna et al., arXiv:2409.12941, the paper's auto-rating prompt
+  - benchmarks/frames/grader_prompt.txt, with its placeholders adapted
+
+
+2. Graders taken from notebooks
+-------------------------------
+
+Three graders come from notebooks whose own source carries no licence statement that we could find
+(the page hosting a notebook may display one). Each is reproduced because its benchmark names it as
+the grader.
+
+SealQA
+  - benchmarks/seal/grader_prompt.txt: the SealQA authors' changes to the simple-evals grader, from
+    the Colab grading template linked by the vtllms/sealqa dataset card. That dataset repository
+    is Apache-2.0.
+
+SimpleQA Verified
+  - benchmarks/simpleqa_verified/grader_prompt.txt: the SimpleQA Verified authors' changes to the
+    simple-evals grader, from the benchmark's Kaggle starter notebook, which the
+    google/simpleqa-verified dataset card (MIT) links as its evaluation prompt.
+
+DeepSearchQA
+  - benchmarks/dsqa/grader_prompt.txt: the benchmark's autorater prompt, from its Kaggle starter
+    notebook, with the `{prompt}` placeholder renamed `{question}`
+  - benchmarks/dsqa/bench.py: the verdict parser and the scoring, ported from the same notebook
+
+
+3. Examples inside the grader prompts
+-------------------------------------
+
+The demonstration examples in these grader prompts were written by the prompts' authors, not by
+us. Several are rows of the benchmark being graded, which is how the authors wrote them.
+
+
+4. Licence texts
+----------------
+
+  - MIT: LICENSE. Each MIT entry above applies it under its own copyright line.
+  - Apache License 2.0: LICENSES/Apache-2.0.txt
+
+
+5. Datasets
+-----------
+
+No benchmark dataset is redistributed here. Each loader downloads its dataset from the benchmark's
+own source, under that dataset's terms. HLE is gated: its terms must be accepted upstream before
+the dataset can be read.

@@ -1,0 +1,3 @@
+
+## Find the list, not the items
+This request asks for EVERY entity meeting a condition. Assembling that from one page per item makes every item an independent chance to be wrong. So spend your first searches looking for the DOCUMENT that enumerates them all — the ranking, the official register, the regulatory index, the canonical "list of ..." page, the census table — and search for it the way you would search for a document, naming its publisher and its kind. Once you have candidates, also search for SIBLINGS: name the ones you already have and ask what else belongs beside them.

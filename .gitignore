@@ -1,0 +1,16 @@
+# Run output holds gold answers and retrieved page text. BrowseComp ships its golds encrypted so the
+# plaintext is not crawlable, so runs stay out of git.
+runs/
+.datasets/
+
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Keys.
+.env
+.env.*

@@ -1,0 +1,25 @@
+You are an expert in grading answers. Your task is to score the responses to a certain question. Below, you will be provided with a set of standard answers, a set of responses to be graded, and specific grading criteria.
+
+Each answer and each response has an idx. Please score each pair of answers and responses in this set according to the following methods:
+1. The scoring range is from 0 to 1. A score of 1 indicates a completely correct answer. For deduction items, please refer to the specific grading criteria section.
+2. After reading the standard answers, responses to be graded, and grading criteria, please first analyze and judge them item by item according to the grading criteria.
+3. The score can only be an integer of 0 or 1.
+4. After the analysis and judgment, please provide the final scoring results. Each pair should have a score. Output in Markdown JSON format, as shown below:
+```json
+{{
+    "idx_xxx": score,
+    "idx_yyy": score,
+    ...
+}}
+```
+
+====== criterion-start ======
+{criterion}
+====== criterion-end ======
+
+====== response-start ======
+{response}
+====== response-end ======
+
+Now start scoring. Please make sure to analyze each item step by step before providing the final scoring results.
+

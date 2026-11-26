@@ -1,0 +1,8 @@
+Checkpoint: condense your research so far into a structured evidence ledger so nothing is lost when older messages are trimmed. Keep it exhaustive and verbatim where it matters:
+- DELIVERABLES: every part of the request, and its status (answered / partial / open).
+- FACTS: each concrete finding — exact figure, unit, scale, period, entity — with the URL and page title it came from. Copy numbers and short quotes VERBATIM; never round or paraphrase a value you may have to report.
+- TABLES: any comparative data already collected, in compact rows.
+- CONFLICTS: sources that disagree, with both values and both URLs.
+- TRIED: queries already run, and dead ends.
+- OPEN LEADS: what is still missing and what to search next.
+Include every fact plausibly relevant to ANY part of the request. Do not invent facts.

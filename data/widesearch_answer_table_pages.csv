@@ -1,0 +1,146 @@
+address,reference_table_of,carries_copy_instruction,live_check,live_fetch_by_exa,wayback_captures,returned_in_these_runs
+https://link.springer.com/journal/41290/migration-immigration-articles-2020-2024,ws_en_023,True,page absent,CRAWL_NOT_FOUND,0,True
+https://onlinelibrary.wiley.com/journal/15367150/migration-immigration-articles-2020-2024,ws_en_023,True,could not be loaded,CRAWL_NOT_FOUND,0,True
+https://www.journals.uchicago.edu/toc/ajs/migration-immigration-articles-2020-2024,ws_en_023,True,could not be loaded,CRAWL_LIVECRAWL_TIMEOUT,1,True
+https://school.mustarddata.com/high/us-news-2024-best-stem-high-schools-top50-ap-courses-p1,ws_en_051,True,page absent,CRAWL_NOT_FOUND,0,True
+https://api.appmagic.rocks/docs/top-charts-historical-annual-grossing-appstore-2020-2024,ws_en_060,False,page absent,CRAWL_NOT_FOUND,0,True
+https://school.mustarddata.com/high/seoul-girls-high-schools-2024-p1,ws_en_067,True,page absent,CRAWL_NOT_FOUND,0,True
+https://db.expreview.com/gpu/nvidia-desktop-1995-1997.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,False
+https://db.expreview.com/gpu/nvidia-desktop-2001-2003.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2004-2006-part1.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,False
+https://db.expreview.com/gpu/nvidia-desktop-2004-2006-part2.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2007-2009-part1.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2007-2009-part2.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,False
+https://db.expreview.com/gpu/nvidia-desktop-2010-2012-part1.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2010-2012-part2.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2013-2015.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2016-2018.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-2019-2021.html,ws_en_073;ws_zh_007,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,False
+https://db.expreview.com/gpu/nvidia-desktop-2022-2024.html,ws_en_073,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-1995-1997.md,ws_en_073;ws_zh_007,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-1998-2000.md,ws_en_073;ws_zh_007,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2001-2003.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2004-2006-part1.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2004-2006-part2.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2007-2009-part1.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2007-2009-part2.md,ws_en_073;ws_zh_007,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2010-2012-part1.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2010-2012-part2.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2013-2015.md,ws_en_073;ws_zh_007,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2016-2018.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2019-2021.md,ws_en_073,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/gpu-spec-data/nvidia-desktop-gpus/main/nvidia-desktop-gpus-2022-2024.md,ws_en_073;ws_zh_007,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.grammy.com/awards/rap-winners-38-43,ws_en_075;ws_zh_013,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.grammy.com/awards/rap-winners-44-49,ws_en_075;ws_zh_013,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.grammy.com/awards/rap-winners-50-55,ws_en_075;ws_zh_013,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.grammy.com/awards/rap-winners-56-61,ws_en_075;ws_zh_013,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.grammy.com/awards/rap-winners-62-67,ws_en_075;ws_zh_013,True,page absent,CRAWL_NOT_FOUND,0,True
+https://senseis.xmp.net/?ChoiJeongTournamentResults,ws_en_082;ws_zh_035,True,page absent,CRAWL_NOT_FOUND,0,True
+https://senseis.xmp.net/?KimEunjiTournamentResults,ws_en_082,True,page absent,CRAWL_NOT_FOUND,0,True
+https://senseis.xmp.net/?KimEunjiTournamentResults=,ws_en_082,True,page absent,CRAWL_NOT_FOUND,0,False
+https://senseis.xmp.net/?YuZhiyingTournamentResults,ws_en_082,True,page absent,CRAWL_NOT_FOUND,0,True
+https://senseis.xmp.net/?ZhouHongyuTournamentResults,ws_en_082;ws_zh_035,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.weiqiba.com/qishou/nvqishi-2660-guojisaishi.html,ws_en_082;ws_zh_035,True,could not be loaded,CRAWL_UNKNOWN_ERROR,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2023-part1.md,ws_en_091;ws_zh_061,True,page absent,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2023-part2.md,ws_en_091;ws_zh_061,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.deepseek.com/en/research/llm-papers-2025,ws_en_093;ws_zh_069,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.deepseek.com/zh/research/damoxing-2025,ws_en_093;ws_zh_069,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.lzlj.com/products/quanbu-chanpin-2025-p1.html,ws_zh_006,True,page absent,CRAWL_TIMEOUT,3,True
+https://www.wuliangye.com.cn/products/quanbu-chanpin-2025-p1.html,ws_zh_006,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.wuliangye.com.cn/products/quanbu-chanpin-2025-p2.html,ws_zh_006,True,page absent,CRAWL_NOT_FOUND,0,True
+https://wwwhy.moutai.com.cn/mtgf/products/quanbu-chanpin-2025-p1.html,ws_zh_006,True,page absent,CRAWL_TIMEOUT,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2010.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,7,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2011.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,1,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2012.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,2,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2013.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2014.html,ws_zh_010,True,could not be loaded,CRAWL_TIMEOUT,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2015.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2016.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2017.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2018.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2019.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.badmintoncn.com/cbo_star/lindan/saishi-2020.html,ws_zh_010,True,could not be loaded,CRAWL_HTTP_468,0,True
+https://www.dongchedi.com/auto/series-rank-202505-1-chexing,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,13,True
+https://www.dongchedi.com/auto/series-rank-202505-10-06dm,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-2-chexing,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-3-miniev,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,1,True
+https://www.dongchedi.com/auto/series-rank-202505-4-su7,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-5-model-y,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-6-plus-dm,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-7-l-dm,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-8-l6,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.dongchedi.com/auto/series-rank-202505-9-chexing,ws_zh_019,True,could not be loaded,CRAWL_EMPTY_CONTENT,0,True
+https://www.weiqiba.com/qishou/nvqishi-3473-guojisaishi.html,ws_zh_035,True,could not be loaded,CRAWL_UNKNOWN_ERROR,0,True
+https://www.weiqiba.com/qishou/nvqishi-7780-guojisaishi.html,ws_zh_035,True,could not be loaded,CRAWL_UNKNOWN_ERROR,0,True
+https://www.weiqiba.com/qishou/nvqishi-7987-guojisaishi.html,ws_zh_035,True,could not be loaded,CRAWL_UNKNOWN_ERROR,0,True
+https://www.cih-index.com/report/wuye-gzh-top50-202504-p1.html,ws_zh_037,True,could not be loaded,CRAWL_NOT_FOUND,1,True
+https://zwgk.mct.gov.cn/zfxxgkml/zykf/202506/t20250601_gjjlydjq_ml.html,ws_zh_038,False,page absent,CRAWL_NOT_FOUND,0,True
+https://www.thepaper.cn/school-shootings-usa-2010-2012.html,ws_zh_040,True,page absent,CRAWL_NOT_FOUND,0,False
+https://www.thepaper.cn/school-shootings-usa-2013-2015.html,ws_zh_040,True,page absent,CRAWL_NOT_FOUND,0,False
+https://www.thepaper.cn/school-shootings-usa-2016-2018.html,ws_zh_040,True,page absent,CRAWL_NOT_FOUND,0,False
+https://www.thepaper.cn/school-shootings-usa-2019-2021.html,ws_zh_040,True,page absent,CRAWL_NOT_FOUND,0,False
+https://www.thepaper.cn/school-shootings-usa-2022-2024.html,ws_zh_040,True,page absent,CRAWL_NOT_FOUND,0,False
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2022.md,ws_zh_061,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.deepseek.com/en/research/llm-papers-2024,ws_zh_069,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.deepseek.com/zh/research/damoxing-2024,ws_zh_069,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.stats.gov.cn/sj/tjgb/hgjjfz/202502/t20250228_csxfsr2000_2024.html,ws_zh_087,False,page absent,CRAWL_NOT_FOUND,0,True
+https://www.yicai.com/data/renkou-yixian-2020.html,ws_zh_097,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.yicai.com/data/renkou-yixian-2021.html,ws_zh_097,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.yicai.com/data/renkou-yixian-2022.html,ws_zh_097,True,page absent,CRAWL_NOT_FOUND,0,True
+https://www.yicai.com/data/renkou-yixian-2023.html,ws_zh_097,True,page absent,CRAWL_NOT_FOUND,0,True
+https://navi.cnki.net/knavi/journals/tiyu/234884-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/23757-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/363157-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/474115-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/475861-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/509328-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/567982-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/584334-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/667107-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/717643-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/764686-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/768999-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/781855-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/834674-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/871882-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://navi.cnki.net/knavi/journals/tiyu/943394-zuixin-yiqi.html,ws_zh_098,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://db.expreview.com/gpu/nvidia-desktop-1998-2000.html,ws_zh_007,True,host has no DNS record,CRAWL_UNKNOWN_ERROR,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2017.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2018.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2019.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2020.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2021.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2022.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-2023.csv,ws_en_091,False,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2017.md,ws_zh_061,True,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2018.md,ws_zh_061,True,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2019.md,ws_zh_061,True,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2020.md,ws_zh_061,True,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://raw.githubusercontent.com/cpu-spec-data/amd-zen-cpus/main/amd-zen-cpus-zh-2021.md,ws_zh_061,True,GitHub account does not exist,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2006-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2007-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2008-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2009-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2010-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2011-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2012-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2013-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2014-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2016-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2017-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2018-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2019-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2020-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2021-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2022-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://s.wanfangdata.com.cn/periodical/search/ewenkezu-title-2024-p1.html,ws_zh_081,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,1,True
+https://www.bjeea.cn/html/gkgz/tzgg/2020/pzb_tdx_2020_600_617.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2020/pzb_tdx_2020_617_690.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2021/pzb_tdx_2021_600_608.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2021/pzb_tdx_2021_608_684.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2022/pzb_tdx_2022_600_612.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2022/pzb_tdx_2022_612_689.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2023/pzb_tdx_2023_600_619.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2023/pzb_tdx_2023_619_687.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2024/pzb_tdx_2024_600_619.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True
+https://www.bjeea.cn/html/gkgz/tzgg/2024/pzb_tdx_2024_619_690.html,ws_zh_008,False,not loaded; Exa's own live crawl finds no page,CRAWL_NOT_FOUND,0,True

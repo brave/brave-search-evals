@@ -1,0 +1,7 @@
+Before you write, check your coverage against the request itself:
+
+<request>
+{question}
+</request>
+
+List every deliverable the request asks for — including the ones stated in passing — and mark each COVERED (you have the specific figures, with sources) or OPEN. If anything is OPEN and one more search would close it, search now. If it cannot be closed from the web, say what is missing. Do not write the report here; you will be asked for it next.

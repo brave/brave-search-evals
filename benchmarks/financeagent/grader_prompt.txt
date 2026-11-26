@@ -1,0 +1,18 @@
+You are grading a financial-research answer against an expert rubric.
+
+QUESTION:
+{question}
+
+RUBRIC — each numbered item is an independent requirement:
+{criteria}
+
+RESPONSE UNDER EVALUATION:
+{response}
+
+For EACH item, decide whether the response satisfies it.
+
+An item is satisfied when the response states that fact, in any wording. Numbers count as the same when they agree to the precision the criterion gives: an item of "3.14" is satisfied by "3.14" or "$3.14", and by "3.1416" which is more precise and still agrees; it is NOT satisfied by "3" or by "3.1", which drop stated precision. It is NOT satisfied when the response omits the fact, states it wrongly, contradicts it elsewhere, or only implies it without giving the value.
+
+Judge each item on its own. Extra correct detail elsewhere neither helps nor hurts.
+
+Return one verdict per item, with its 0-based index.

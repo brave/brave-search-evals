@@ -21,6 +21,8 @@ jobs:
           version: "0.13.6"
       - run: uv sync --locked
       - run: uv run python run.py --help
+      # Fails when a locked dependency has a known vulnerability (`uv audit` is still a preview command).
+      - run: uv audit --locked --preview-features audit-command
       # ruff is not a project dependency, so it runs as a standalone tool.
       - run: uvx ruff@0.15.1 check .
       - run: uvx ruff@0.15.1 format --check .

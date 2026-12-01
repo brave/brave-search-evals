@@ -1,6 +1,6 @@
 [build-system]
-# 77: the first to take `project.license-files`.
-requires = ["setuptools>=77"]
+# Pinned like the other dependencies. It needs 77 or later, the first to take `project.license-files`.
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -16,16 +16,20 @@ classifiers = ["Private :: Do Not Upload"]
 # licence's text, which NOTICE cites.
 license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
 dependencies = [
-    "httpx>=0.27",
-    "openai>=3.0",           # Responses API
-    "anthropic>=2.3",        # Messages API: adaptive thinking, `output_config`
-    "pyarrow>=16",           # parquet datasets
-    "pandas>=2.2,<3",        # WideSearch scoring, as upstream: pandas 3 keeps NaN through `astype(str)`
-    "dateparser>=1.2",       # WideSearch `norm_date` and `date_near`
+    "httpx==0.28.1",
+    "openai==3.5.0",         # Responses API
+    "anthropic==2.3.0",      # Messages API: adaptive thinking, `output_config`
+    "pyarrow==25.0.1",       # parquet datasets
+    "pandas==2.3.3",         # WideSearch scoring, as upstream. Not 3: it keeps NaN through `astype(str)`
+    "dateparser==1.4.2",     # WideSearch `norm_date` and `date_near`
 ]
 
-# Kept, though empty, so that uv takes its settings from here and not from a parent directory.
+[dependency-groups]
+dev = ["ruff==0.15.1"]
+
 [tool.uv]
+# New releases wait a week before uv will resolve to them, so a malicious one has time to be caught.
+exclude-newer = "7 days"
 
 [tool.setuptools.packages.find]
 include = ["harness*", "benchmarks*"]

@@ -112,7 +112,8 @@ Claude 4.6 or later) or an `openrouter/…` model, and needs the matching key: `
 
 To use a model you serve yourself, point `--answerer-base-url` at an OpenAI-compatible server such
 as vLLM or SGLang. Set `ANSWERER_API_KEY` if the server needs a key, and `CHAT_TEMPLATE_KWARGS=0` if
-it rejects vLLM's `chat_template_kwargs`.
+it rejects vLLM's `chat_template_kwargs`. The harness refuses to send a key over plain HTTP,
+except to `localhost`: use `https`, or tunnel the server.
 
 `--reasoning-effort` sets the reasoning effort, and `--sampling` the decoding settings as JSON
 (`'{"temperature":1.0,"top_p":0.95}'`). Both are recorded in the manifest.
@@ -220,6 +221,7 @@ harness/spec.py           what a benchmark declares, and the dataset pin-and-ver
 harness/metrics.py        the scoring primitives
 benchmarks/<name>/        prompts, dataset pin, scaffold settings, judge profile, metric
 data/                     the leaked pages and per-question scores behind the published results
+tests/                    tests of the harness's guards: `uv run pytest`
 docs/HARNESS.md           how a run works
 .agents/skills/           instructions for coding agents that run the evals
 ```

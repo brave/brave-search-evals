@@ -15,10 +15,12 @@ from __future__ import annotations
 
 import asyncio
 import contextlib
+import ipaddress
 import json
 import os
 import random
 import re
+import sys
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -98,6 +100,31 @@ class Reply:
     raw: Any = None  # the API's own response, written to the raw dump and then dropped
 
 
+def is_this_machine(host: str) -> bool:
+    try:
+        ip = ipaddress.ip_address(host)
+    except ValueError:  # a name, not an address
+        return host == "localhost"
+    return ip.is_loopback or ip.is_unspecified  # 0.0.0.0, as servers print it, is never another machine
+
+
+def check_base_url(base_url: str, *, has_key: bool) -> None:
+    """Refuse a served model's URL that would send a key unencrypted to another machine."""
+    # No message echoes the URL: it can hold a password.
+    u = urlparse(base_url)
+    if u.scheme not in ("http", "https") or not u.hostname:
+        raise SystemExit("base URL: give a full URL, such as http://localhost:8000/v1")
+    if u.scheme == "https" or is_this_machine(u.hostname):
+        return
+    if has_key or u.password:
+        raise SystemExit(
+            f"base URL: plain HTTP to {u.hostname} would send the key unencrypted. Use https, tunnel the "
+            f"server to localhost, or unset ANSWERER_API_KEY or JUDGE_API_KEY if it needs no key."
+        )
+    # Keyless servers on a private network are common, so this one is only a warning.
+    print(f"warning: plain HTTP to {u.hostname}: prompts and answers travel unencrypted", file=sys.stderr)
+
+
 @dataclass
 class Chat:
     """One model behind its API: completions with retries and deadlines, and prompt token counts."""
@@ -148,6 +175,7 @@ class Chat:
         if hosted := next((p for p, (url, _) in PROVIDERS.items() if urlparse(url).hostname == host), None):
             spec = f"{hosted}/{spec.removeprefix(f'{hosted}/')}"
         elif base_url:
+            check_base_url(base_url, has_key=bool(api_key))
             return cls("compatible", spec, base_url, api_key or "not-needed", **kw)
         provider, _, model = spec.partition("/")
         if provider not in PROVIDERS or not model:

@@ -169,7 +169,7 @@ class Bench:
     def build_messages(self, t: Task, hits: list) -> list[dict]:
         """Single-search mode: the messages sent to the answerer. Override when a reference prompt
         is not a system/user pair."""
-        # Chat and tool delimiters are blanked so a page cannot fake a turn boundary. With no hits, say
+        # Chat and tool delimiters are replaced so a page cannot fake a turn boundary. With no hits, say
         # so plainly: `format_hits`' advice to re-issue is for an agent holding the tool.
         context = sanitize_untrusted(format_hits(hits)) if hits else "(no search results)"
         return [

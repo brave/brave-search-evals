@@ -27,7 +27,7 @@ turns run out.
 
 Both modes render results with the same function, `format_hits`: a numbered list of titles, URLs,
 dates where the API gives them, and the returned text. Chat and tool delimiters inside page text are
-blanked in both modes. In agent mode, the results of each search are also wrapped in an
+replaced with `…` in both modes. In agent mode, the results of each search are also wrapped in an
 `<untrusted_web_content>` block.
 
 ## The agent loop

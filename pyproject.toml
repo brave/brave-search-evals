@@ -25,7 +25,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest==9.2.0", "ruff==0.15.1"]
+dev = ["pytest==9.2.0", "ruff==0.17.6"]
 
 [tool.uv]
 # New releases wait a week before uv will resolve to them, so a malicious one has time to be caught.

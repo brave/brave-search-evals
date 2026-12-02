@@ -18,7 +18,7 @@ license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
 dependencies = [
     "httpx==0.28.1",
     "openai==3.59.0",        # Responses API
-    "anthropic==2.14.0",     # Messages API: adaptive thinking, `output_config`
+    "anthropic==2.16.0",     # Messages API: adaptive thinking, `output_config`
     "pyarrow==26.0.1",       # parquet datasets
     "pandas==3.1.1",         # WideSearch scoring, as upstream
     "dateparser==1.5.1",     # WideSearch `norm_date` and `date_near`

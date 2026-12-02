@@ -165,6 +165,35 @@ The smaller samples don't explain the drop from 39 to 6. For each pair, we remov
 were leaked ones. On average over 200 draws, 23.1 of the 39 comparisons stayed significant, and never fewer than 18.
 This control isn't part of `reproduce.py`. It uses the same tests, with 10,000 draws each.
 
+## The same numbers under other significance tests
+
+The paired test with Holm's correction is one reasonable choice among several, so the post's
+[statistical appendix][appendix] repeats the comparisons under eight methods. Each cell below gives the number of
+significant comparisons, with our wins and losses among them in parentheses. The middle column is the set
+`comparisons.csv` uses: for each pair, the questions where neither provider returned a leaked page. The last column is
+stricter and keeps only the questions where none of the six providers did, so every pair is compared on the same
+questions.
+
+| Method | All questions | Neither provider leaked | No provider leaked |
+|---|---|---|---|
+| As published: paired test, Holm over the 15 pairs of a benchmark | **39 (7–7)** | **6 (5–0)** | **5 (5–0)** |
+| No correction | 55 (11–10) | 13 (9–2) | 12 (9–0) |
+| Benjamini–Hochberg over the 15 pairs | 45 (9–9) | 6 (5–0) | 8 (6–0) |
+| Mid-p McNemar test, Holm over the 15 pairs | 39 (7–7) | 6 (5–0) | 5 (5–0) |
+| Benjamini–Hochberg over all 180 comparisons | 39 (7–7) | 5 (5–0) | 3 (3–0) |
+| Holm over all 180 comparisons | 21 (4–4) | 4 (4–0) | 2 (2–0) |
+| Unpaired test, Holm over the 15 pairs | 21 (4–4) | 3 (3–0) | 2 (2–0) |
+| Holm over our 5 comparisons per benchmark (60 comparisons, not 180) | 16 (8–8) | 6 (6–0) | 8 (8–0) |
+
+Whatever the method, **removing the leaked questions cuts the number of significant comparisons by half or more**. On
+the questions no provider leaked, **none of our losses is left under any method**, and under the published test the five
+comparisons that are still significant are all wins of ours. The two losses in the middle column are to Parallel `fast`,
+on BrowseComp and DeepSearchQA, and they appear only when nothing is corrected.
+
+The unpaired test ignores that both providers answered the same questions. It is in the table because it is what
+comparing two published scores amounts to. The last column isn't computed by `reproduce.py`. Some of its tests draw
+random samples, so a comparison close to the threshold can change sides between runs, and its counts can move by one.
+
 ## What the list does not cover
 
 The list misses leaked pages:
@@ -299,3 +328,4 @@ error, and never the table.
   that crawlers can reach.
 
 [post]: https://brave.com/blog/search-api-benchmarks/
+[appendix]: https://brave.com/static-assets/files/search-api-benchmarks-data-companion.html

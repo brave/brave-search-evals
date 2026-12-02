@@ -1,6 +1,6 @@
 # Leaked benchmark answers in search results: the data
 
-This folder has the data behind [Every search API is the best… when the answers are already known][post].
+This folder has the data behind [Every search API is the best… when the answers are known][post].
 
 We ran eleven public benchmarks with this harness on six search API configurations, which we call providers: our own
 API, Exa, Keenable, Perplexity, and Parallel in its `advanced` and `fast` modes. Then we looked for the benchmarks' own

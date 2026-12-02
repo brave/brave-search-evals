@@ -5,7 +5,7 @@
 The harness we used at Brave to compare search APIs on eleven public benchmarks,<br>
 with the prompts and the data behind our results.
 
-Read the post: [Every search API is the best… when the answers are already known][post]
+Read the post: [Every search API is the best… when the answers are known][post]
 
 [Quick start](#quick-start) · [Search APIs](#search-apis) · [Models and judges](#models-and-judges)
 · [Output](#output) · [Published results](#published-results) · [Data](#data)

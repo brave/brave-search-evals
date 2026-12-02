@@ -183,6 +183,15 @@ GPT-6 Luna both answered and graded on all twelve boards
 each other. The runs used an earlier revision of the harness, and search APIs and hosted models keep
 changing, so you won't get exactly the same numbers if you run them again.
 
+**Most of the significant differences between search APIs disappear once the leaked questions are
+set aside.** We compared the six search API configurations two at a time on each of the twelve
+boards, which makes 180 comparisons. On all questions, **39** of them are statistically significant,
+and our API wins 7 and loses 7. On the questions where no search API returned a leaked page,
+**5 remain, and our API wins all five**: none of its losses is left. It has the highest score on
+three boards (DRACO, SimpleQA and SimpleQA Verified), and on the other nine no search API is
+significantly ahead of it. The post's [statistical appendix][appendix] repeats the analysis under
+eight ways of testing significance, and **under each one our API still has no significant loss**.
+
 ### Why there is no leaderboard
 
 Scores depend on the model that answers, on the judge, on each API's settings and on the day of the
@@ -250,3 +259,4 @@ please don't publish anything from `runs/` except `summary.json` and `manifest.j
 store and publish from the search APIs' results depends on their terms.
 
 [post]: https://brave.com/blog/search-api-benchmarks/
+[appendix]: https://brave.com/static-assets/files/search-api-benchmarks-data-companion.html

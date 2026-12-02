@@ -249,5 +249,4 @@ questions, reference answers and page text in the clear, so for BrowseComp, Brow
 please don't publish anything from `runs/` except `summary.json` and `manifest.json`. What you may
 store and publish from the search APIs' results depends on their terms.
 
-<!-- The post's address: replace this one line when it is published. -->
-[post]: https://brave.com/blog/
+[post]: https://brave.com/blog/search-api-benchmarks/

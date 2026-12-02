@@ -298,5 +298,4 @@ error, and never the table.
 - **The list says nothing about why the indexes have these pages.** Most are dataset copies, evaluation logs and papers
   that crawlers can reach.
 
-<!-- The post's address: replace this one line when it is published. -->
-[post]: https://brave.com/blog/
+[post]: https://brave.com/blog/search-api-benchmarks/

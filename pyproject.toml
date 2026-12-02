@@ -19,7 +19,7 @@ dependencies = [
     "httpx==0.28.1",
     "openai==3.5.0",         # Responses API
     "anthropic==2.3.0",      # Messages API: adaptive thinking, `output_config`
-    "pyarrow==25.0.1",       # parquet datasets
+    "pyarrow==26.0.1",       # parquet datasets
     "pandas==2.3.3",         # WideSearch scoring, as upstream. Not 3: it keeps NaN through `astype(str)`
     "dateparser==1.4.2",     # WideSearch `norm_date` and `date_near`
 ]

@@ -16,7 +16,7 @@ classifiers = ["Private :: Do Not Upload"]
 # licence's text, which NOTICE cites.
 license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
 dependencies = [
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "openai==3.59.0",        # Responses API
     "anthropic==2.14.0",     # Messages API: adaptive thinking, `output_config`
     "pyarrow==26.0.1",       # parquet datasets
